@@ -1,0 +1,26 @@
+# Env / secrets
+.env
+.env.local
+
+# Browser profile (chứa cookie đã login — NEVER commit)
+browser_profile/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+*.egg-info/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+
+# Claude Code state (local config, không liên quan project)
+.claude/
+
+# Snapshots (debug data)
+snapshots/
+/tmp/
